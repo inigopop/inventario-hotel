@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Inventario Hotel</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
+</head>
+<body>
+    <div id="app-container">
+        <header>
+            <h1>Inventario de Bares</h1>
+            <p id="status">Por favor, carga tu archivo de inventario.</p>
+        </header>
+
+        <div id="controls">
+            <label for="file-upload" class="custom-file-upload">
+                <img src="https://icongr.am/clarity/upload.svg?size=24&color=ffffff" alt="Upload"> Cargar Excel
+            </label>
+            <input id="file-upload" type="file" accept=".xlsx, .xls">
+            
+            <button id="mic-button" disabled>
+                <img src="https://icongr.am/clarity/microphone.svg?size=24&color=ffffff" alt="Microphone"> Hablar
+            </button>
+        </div>
+        
+        <div id="actions">
+            <button id="reset-button" class="secondary-button" disabled>Resetear Cantidades</button>
+            <button id="export-button" class="export-button" disabled>Exportar</button>
+        </div>
+
+        <main id="inventory-list">
+            </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
